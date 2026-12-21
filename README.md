@@ -1,5 +1,5 @@
 # 👋 Hello，我是uscsy
-<img src="https://cdn.jsdelivr.net/gh/uscsy/uscsy@main/mask.png" width="240" alt="个人照片">
+<img src="./mask.png" width="240" alt="个人美照">
 
 ## 🩺 专业方向
 介入超声|心脏超声
