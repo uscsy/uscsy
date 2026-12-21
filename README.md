@@ -1,5 +1,5 @@
 # 👋 Hello，我是uscsy
-<img src="./mask.jpg" width="240" alt="个人照片">
+<img src="./mask.png" width="240" alt="个人照片">
 
 介入超声副主任医师，热爱临床，持续精进。
 
